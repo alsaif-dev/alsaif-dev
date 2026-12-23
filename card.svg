@@ -83,15 +83,17 @@
 <text x='24' y='620.5' xml:space='preserve' textLength='307' lengthAdjust='spacingAndGlyphs'>             ...::-===*####%%%%#########**#%%##%#*****##**###****-:....     </text>
 <text x='24' y='628' xml:space='preserve' textLength='307' lengthAdjust='spacingAndGlyphs'>             ...:::-==**#***##***+***###*+*#######****######***-:...:--     </text>
 </g><g font-size='15px' fill='#c9d1d9'>
-<text x='370' y='184' xml:space='preserve' textLength='464' lengthAdjust='spacingAndGlyphs'><tspan fill='#58a6ff'>alsaif@github</tspan> <tspan fill='#484f58'>──────────────────────────────────────────</tspan></text>
-<text x='370' y='208' xml:space='preserve' textLength='464' lengthAdjust='spacingAndGlyphs'><tspan fill='#ffa657'>OS:</tspan> <tspan fill='#484f58'>....................................</tspan> Windows 11, iOS</text>
-<text x='370' y='232' xml:space='preserve' textLength='464' lengthAdjust='spacingAndGlyphs'><tspan fill='#ffa657'>Role:</tspan> <tspan fill='#484f58'>....................................</tspan> App Developer</text>
-<text x='370' y='256' xml:space='preserve' textLength='464' lengthAdjust='spacingAndGlyphs'><tspan fill='#ffa657'>Building:</tspan> <tspan fill='#484f58'>.......................</tspan> Sukkar, a diabetes app</text>
-<text x='370' y='304' xml:space='preserve' textLength='464' lengthAdjust='spacingAndGlyphs'><tspan fill='#ffa657'>Languages.Programming:</tspan> <tspan fill='#484f58'>..........</tspan> TypeScript, JavaScript</text>
-<text x='370' y='328' xml:space='preserve' textLength='464' lengthAdjust='spacingAndGlyphs'><tspan fill='#ffa657'>Stack:</tspan> <tspan fill='#484f58'>.....................</tspan> React Native, Expo, Next.js</text>
-<text x='370' y='352' xml:space='preserve' textLength='464' lengthAdjust='spacingAndGlyphs'><tspan fill='#ffa657'>Backend:</tspan> <tspan fill='#484f58'>....................</tspan> Postgres, Supabase, Vercel</text>
-<text x='370' y='376' xml:space='preserve' textLength='464' lengthAdjust='spacingAndGlyphs'><tspan fill='#ffa657'>Languages.Real:</tspan> <tspan fill='#484f58'>................</tspan> Arabic, English, French</text>
+<text x='370' y='160' xml:space='preserve' textLength='464' lengthAdjust='spacingAndGlyphs'><tspan fill='#58a6ff'>alsaif@github</tspan> <tspan fill='#484f58'>──────────────────────────────────────────</tspan></text>
+<text x='370' y='184' xml:space='preserve' textLength='464' lengthAdjust='spacingAndGlyphs'><tspan fill='#ffa657'>OS:</tspan> <tspan fill='#484f58'>....................................</tspan> Windows 11, iOS</text>
+<text x='370' y='208' xml:space='preserve' textLength='464' lengthAdjust='spacingAndGlyphs'><tspan fill='#ffa657'>Role:</tspan> <tspan fill='#484f58'>....................................</tspan> App Developer</text>
+<text x='370' y='232' xml:space='preserve' textLength='464' lengthAdjust='spacingAndGlyphs'><tspan fill='#ffa657'>Building:</tspan> <tspan fill='#484f58'>.......................</tspan> Sukkar, a diabetes app</text>
+<text x='370' y='280' xml:space='preserve' textLength='464' lengthAdjust='spacingAndGlyphs'><tspan fill='#ffa657'>Languages.Programming:</tspan> <tspan fill='#484f58'>..........</tspan> TypeScript, JavaScript</text>
+<text x='370' y='304' xml:space='preserve' textLength='464' lengthAdjust='spacingAndGlyphs'><tspan fill='#ffa657'>Stack:</tspan> <tspan fill='#484f58'>.....................</tspan> React Native, Expo, Next.js</text>
+<text x='370' y='328' xml:space='preserve' textLength='464' lengthAdjust='spacingAndGlyphs'><tspan fill='#ffa657'>Backend:</tspan> <tspan fill='#484f58'>....................</tspan> Postgres, Supabase, Vercel</text>
+<text x='370' y='352' xml:space='preserve' textLength='464' lengthAdjust='spacingAndGlyphs'><tspan fill='#ffa657'>Languages.Real:</tspan> <tspan fill='#484f58'>................</tspan> Arabic, English, French</text>
+<text x='370' y='376' xml:space='preserve' textLength='464' lengthAdjust='spacingAndGlyphs'><tspan fill='#ffa657'>Hobbies:</tspan> <tspan fill='#484f58'>...........................................</tspan> Gym</text>
 <text x='370' y='424' xml:space='preserve' textLength='464' lengthAdjust='spacingAndGlyphs'><tspan fill='#484f58'>─ </tspan><tspan fill='#58a6ff'>GitHub Stats</tspan> <tspan fill='#484f58'>─────────────────────────────────────────</tspan></text>
-<text x='370' y='448' xml:space='preserve' textLength='464' lengthAdjust='spacingAndGlyphs'><tspan fill='#ffa657'>Repos:</tspan> <tspan fill='#484f58'>...............................................</tspan> 1</text>
+<text x='370' y='448' xml:space='preserve' textLength='464' lengthAdjust='spacingAndGlyphs'><tspan fill='#ffa657'>Repos:</tspan> <tspan fill='#484f58'>...............................................</tspan> 2</text>
 <text x='370' y='472' xml:space='preserve' textLength='464' lengthAdjust='spacingAndGlyphs'><tspan fill='#ffa657'>Commits:</tspan> <tspan fill='#484f58'>...........................................</tspan> 565</text>
+<text x='370' y='496' xml:space='preserve' textLength='464' lengthAdjust='spacingAndGlyphs'><tspan fill='#ffa657'>Lines of Code:</tspan> <tspan fill='#484f58'>.........</tspan> 143,189 ( <tspan fill="#3fb950">187,501++</tspan>, <tspan fill="#f85149">44,312--</tspan> )</text>
 </g></svg>
