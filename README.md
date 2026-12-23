@@ -1,0 +1,1 @@
+<img src="card.svg" width="100%" alt="alsaif: app developer, building Sukkar, a diabetes app; speaks Arabic, English and French">
