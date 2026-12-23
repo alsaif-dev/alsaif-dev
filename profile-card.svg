@@ -95,6 +95,6 @@
 <text x='370' y='412' xml:space='preserve' textLength='464' lengthAdjust='spacingAndGlyphs'><tspan fill='#484f58'>─ </tspan><tspan fill='#58a6ff'>GitHub Stats</tspan> <tspan fill='#484f58'>─────────────────────────────────────────</tspan></text>
 <text x='370' y='436' xml:space='preserve' textLength='464' lengthAdjust='spacingAndGlyphs'><tspan fill='#ffa657'>Repos:</tspan> <tspan fill='#484f58'>...............................................</tspan> 2</text>
 <text x='370' y='460' xml:space='preserve' textLength='464' lengthAdjust='spacingAndGlyphs'><tspan fill='#ffa657'>Commits:</tspan> <tspan fill='#484f58'>...........................................</tspan> 565</text>
-<text x='370' y='484' xml:space='preserve' textLength='464' lengthAdjust='spacingAndGlyphs'><tspan fill='#ffa657'>Contributions (last year):</tspan> <tspan fill='#484f58'>.......................</tspan> 1,121</text>
+<text x='370' y='484' xml:space='preserve' textLength='464' lengthAdjust='spacingAndGlyphs'><tspan fill='#ffa657'>Contributions:</tspan> <tspan fill='#484f58'>...................................</tspan> 1,123</text>
 <text x='370' y='508' xml:space='preserve' textLength='464' lengthAdjust='spacingAndGlyphs'><tspan fill='#ffa657'>Lines of Code:</tspan> <tspan fill='#484f58'>.........</tspan> 143,189 ( <tspan fill="#3fb950">187,501++</tspan>, <tspan fill="#f85149">44,312--</tspan> )</text>
 </g></svg>
