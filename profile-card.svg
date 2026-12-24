@@ -87,7 +87,7 @@
 <text x='370' y='124' xml:space='preserve' textLength='464' lengthAdjust='spacingAndGlyphs'><tspan fill='#ffa657'>OS:</tspan> <tspan fill='#484f58'>....................................</tspan> Arch Linux, iOS</text>
 <text x='370' y='148' xml:space='preserve' textLength='464' lengthAdjust='spacingAndGlyphs'><tspan fill='#ffa657'>Role:</tspan> <tspan fill='#484f58'>....................................</tspan> App Developer</text>
 <text x='370' y='172' xml:space='preserve' textLength='464' lengthAdjust='spacingAndGlyphs'><tspan fill='#ffa657'>Building:</tspan> <tspan fill='#484f58'>.......................</tspan> Sukkar, a diabetes app</text>
-<text x='370' y='196' xml:space='preserve' textLength='464' lengthAdjust='spacingAndGlyphs'><tspan fill='#ffa657'>Open Source:</tspan> <tspan fill='#484f58'>...................</tspan> Saltator Discord widget</text>
+<text x='370' y='196' xml:space='preserve' textLength='464' lengthAdjust='spacingAndGlyphs'><tspan fill='#ffa657'>Open Source:</tspan> <tspan fill='#484f58'>........</tspan> agent-map, Saltator Discord widget</text>
 <text x='370' y='244' xml:space='preserve' textLength='464' lengthAdjust='spacingAndGlyphs'><tspan fill='#ffa657'>Languages.Programming:</tspan> <tspan fill='#484f58'>..........</tspan> TypeScript, JavaScript</text>
 <text x='370' y='268' xml:space='preserve' textLength='464' lengthAdjust='spacingAndGlyphs'><tspan fill='#ffa657'>Stack:</tspan> <tspan fill='#484f58'>.....................</tspan> React Native, Expo, Next.js</text>
 <text x='370' y='292' xml:space='preserve' textLength='464' lengthAdjust='spacingAndGlyphs'><tspan fill='#ffa657'>Backend:</tspan> <tspan fill='#484f58'>....................</tspan> Postgres, Supabase, Vercel</text>
